@@ -20,7 +20,7 @@
 ### 자격 및 어학
 
 - **자격**　정보처리기사 · SQLD · ADsP · 네트워크관리사 2급 · 한국사능력검정시험 1급
-- **어학**　TOEIC Speaking IM3 · OPIc IM1 · TOEIC 745점
+- **어학**　TOEIC Speaking IM3
 
 ## 기술 스택
 
