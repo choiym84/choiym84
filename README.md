@@ -20,6 +20,5 @@
 
 ---
 
-<a href="https://github.com/choiym84/choiym84/actions/workflows/profile.yml"><img src="./github-stats.svg" width="437" alt="choiym84의 GitHub 활동 통계"></a>
-
-[백준 문제 풀이](https://github.com/choiym84/algo)
+<a href="https://github.com/choiym84/choiym84/actions/workflows/profile.yml"><img src="./github-stats.svg" width="50%" alt="choiym84의 GitHub 활동 통계"></a>
+<a href="https://solved.ac/u/choiym0804"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=choiym0804" width="46%" alt="choiym0804의 백준 티어와 풀이 통계"></a>
