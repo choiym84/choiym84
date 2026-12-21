@@ -1,0 +1,38 @@
+name: Profile stats
+on:
+  schedule:
+    - cron: '23 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/profile.py'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read contributions and draw the card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api graphql -f query='query { user(login:"choiym84") { contributionsCollection { totalCommitContributions totalPullRequestContributions totalIssueContributions totalPullRequestReviewContributions contributionCalendar { weeks { contributionDays { contributionCount weekday } } } } } }' | python3 .github/profile.py
+      - name: Publish changed card
+        run: |
+          git add github-stats.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "GitHub 활동 카드 갱신"
+          git push origin HEAD:master
