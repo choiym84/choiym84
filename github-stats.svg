@@ -6,7 +6,7 @@
     <text x="413" y="33" text-anchor="end" font-size="12" fill="#b4b8d5">Last 12 months</text>
     <path d="M23 50H414" stroke="#333548"/>
     <path d="M1 8H5M11 8H15M8 5A3 3 0 1 0 8 11A3 3 0 1 0 8 5" transform="translate(23 65)" fill="none" stroke="#b498f6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="50" y="78">Commits</text><text x="215" y="78" text-anchor="end" font-weight="700">235</text>
+    <text x="50" y="78">Commits</text><text x="215" y="78" text-anchor="end" font-weight="700">239</text>
     <path d="M3 5V11M4.6 3A1.6 1.6 0 1 1 1.4 3A1.6 1.6 0 1 1 4.6 3M4.6 13A1.6 1.6 0 1 1 1.4 13A1.6 1.6 0 1 1 4.6 13M8 4H11Q13 4 13 6V11M10 2L8 4L10 6M14.6 13A1.6 1.6 0 1 1 11.4 13A1.6 1.6 0 1 1 14.6 13" transform="translate(23 93)" fill="none" stroke="#b498f6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
     <text x="50" y="106">Pull requests</text><text x="215" y="106" text-anchor="end" font-weight="700">35</text>
     <path d="M8 1.5A6.5 6.5 0 1 1 8 14.5A6.5 6.5 0 1 1 8 1.5M8 7V9" transform="translate(23 121)" fill="none" stroke="#b498f6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -98,7 +98,8 @@
     <rect x="392" y="126" width="9" height="9" rx="2" fill="#30354b"/>
     <rect x="392" y="138" width="9" height="9" rx="2" fill="#30354b"/>
     <rect x="404" y="66" width="9" height="9" rx="2" fill="#30354b"/>
-    <rect x="404" y="78" width="9" height="9" rx="2" fill="#6997f3"/>
+    <rect x="404" y="78" width="9" height="9" rx="2" fill="#a9caff"/>
+    <rect x="404" y="90" width="9" height="9" rx="2" fill="#30354b"/>
     <text x="336" y="168" text-anchor="middle" font-size="12" fill="#b4b8d5">Last 13 weeks</text>
   </g>
 </svg>
