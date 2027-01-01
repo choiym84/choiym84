@@ -102,6 +102,7 @@
     <rect x="404" y="90" width="9" height="9" rx="2" fill="#30354b"/>
     <rect x="404" y="102" width="9" height="9" rx="2" fill="#30354b"/>
     <rect x="404" y="114" width="9" height="9" rx="2" fill="#30354b"/>
+    <rect x="404" y="126" width="9" height="9" rx="2" fill="#30354b"/>
     <text x="336" y="168" text-anchor="middle" font-size="12" fill="#b4b8d5">Last 13 weeks</text>
   </g>
 </svg>
